@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jobs>
+  <job>
+    <id>sctt-test-001</id>
+    <title>TEST ONLY - Direct Support Professional 1</title>
+    <employer>So Cal Training Team</employer>
+    <description>Temporary integration test. Not a real vacancy. Do not apply.</description>
+    <city>Montclair</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>fulltime</job_type>
+    <location_type>onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://www.socaltrainingteamjobs.com/?test=1</apply_url>
+  </job>
+  <job>
+    <id>sctt-test-002</id>
+    <title>TEST ONLY - Direct Support Professional 2</title>
+    <employer>So Cal Training Team</employer>
+    <description>Temporary integration test. Not a real vacancy. Do not apply.</description>
+    <city>Montclair</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>fulltime</job_type>
+    <location_type>onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://www.socaltrainingteamjobs.com/?test=2</apply_url>
+  </job>
+</jobs>
