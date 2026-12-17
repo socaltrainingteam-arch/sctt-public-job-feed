@@ -361,24 +361,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:silverado/prn-caregiver-multiple-shifts-available</id>
-    <title>PRN Caregiver (Multiple Shifts Available)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a PRN Caregiver (Multiple Shifts Available) opening in Escondido, California. Employment type: Casual. Employer-stated pay: $19–$23/hr. View the full employer listing, qualifications, and application instructions at the provided CareJobs.Now link. Source: CareJobs.Now.</description>
-    <city>Escondido</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Casual</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/prn-caregiver-multiple-shifts-available?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-04</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>23</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:mbk-senior-living/noc-med-tech</id>
     <title>NOC - Med Tech</title>
     <employer>MBK Senior Living</employer>
@@ -699,24 +681,6 @@
     <publish_date>2026-11-24</publish_date>
     <salary_min>20.5</salary_min>
     <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:belmont-village-aliso-viejo/caregiver-private-care</id>
-    <title>Caregiver Private Care</title>
-    <employer>Belmont Village Aliso Viejo</employer>
-    <description>Belmont Village Aliso Viejo is advertising a Caregiver Private Care opening in Aliso Viejo, California. Employment type: Casual. Employer-stated pay: $21–$22/hr. View the full employer listing, qualifications, and application instructions at the provided CareJobs.Now link. Source: CareJobs.Now.</description>
-    <city>Aliso Viejo</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Casual</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/belmont-village-aliso-viejo/caregiver-private-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-24</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>22</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
