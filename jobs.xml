@@ -1,6 +1,42 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
+    <id>carejobs:pacifica-senior-living/caregiver-part-time-escondido-ca</id>
+    <title>Caregiver (Part-time) - Escondido, CA</title>
+    <employer>Pacifica Senior Living</employer>
+    <description>Pacifica Senior Living is advertising a Caregiver (Part-time) - Escondido, CA opening in Escondido, California. Employment type: Part-time. Employer-stated pay: $17.51–$18.01/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Escondido</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/pacifica-senior-living/caregiver-part-time-escondido-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-16</publish_date>
+    <salary_min>17.51</salary_min>
+    <salary_max>18.01</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:oakmont-senior-living/medication-technician-part-time</id>
+    <title>Medication Technician- Part Time</title>
+    <employer>Oakmont Senior Living</employer>
+    <description>Oakmont Senior Living is advertising a Medication Technician- Part Time opening in Chino Hills, California. Employment type: Part-time. Employer-stated pay: $17.40–$18.25/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Chino Hills</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-part-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-16</publish_date>
+    <salary_min>17.4</salary_min>
+    <salary_max>18.25</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:evolve-treatment-centers/academic-coordinator-residential-counselor-full-time</id>
     <title>Academic Coordinator/Residential Counselor Full Time</title>
     <employer>Evolve Treatment Centers</employer>
@@ -22,11 +58,11 @@
     <id>carejobs:epic-healthcare/medication-technician-vacaville#2</id>
     <title>Medication Technician (Vacaville)</title>
     <employer>Epic Healthcare</employer>
-    <description>Epic Healthcare is advertising a Medication Technician (Vacaville) opening in Vacaville, California. Employment type: Full-time. Employer-stated pay: $18.99–$19/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <description>Epic Healthcare is advertising a Medication Technician (Vacaville) opening in Vacaville, California. Employment type: Part-time. Employer-stated pay: $18.99–$19/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
     <city>Vacaville</city>
     <state>California</state>
     <country>United States</country>
-    <job_type>Full-time</job_type>
+    <job_type>Part-time</job_type>
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
     <apply_url>https://carejobs.now/jobs/epic-healthcare/medication-technician-vacaville?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
@@ -469,24 +505,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:mbk-senior-living/noc-caregiver-memory-care</id>
-    <title>NOC Caregiver - Memory Care</title>
-    <employer>MBK Senior Living</employer>
-    <description>MBK Senior Living is advertising a NOC Caregiver - Memory Care opening in Riverside: Citrus Place, California. Employment type: Part-time. Employer-stated pay: $18–$18.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Riverside: Citrus Place</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/mbk-senior-living/noc-caregiver-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-01</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>18.5</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:mbk-senior-living/medication-technician-full-time-pm</id>
     <title>Medication Technician - Full Time PM</title>
     <employer>MBK Senior Living</employer>
@@ -524,9 +542,9 @@
   </job>
   <job>
     <id>carejobs:mbk-senior-living/caregiver-full-time-pm</id>
-    <title>Caregiver - Full Time PM</title>
+    <title>Caregiver - Full-Time PM</title>
     <employer>MBK Senior Living</employer>
-    <description>MBK Senior Living is advertising a Caregiver - Full Time PM opening in Orange: Kirkwood Orange, California. Employment type: Full-time. Employer-stated pay: $20–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <description>MBK Senior Living is advertising a Caregiver - Full-Time PM opening in Orange: Kirkwood Orange, California. Employment type: Full-time. Employer-stated pay: $20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
     <city>Orange: Kirkwood Orange</city>
     <state>California</state>
     <country>United States</country>
@@ -536,7 +554,7 @@
     <apply_url>https://carejobs.now/jobs/mbk-senior-living/caregiver-full-time-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
     <publish_date>2026-12-01</publish_date>
     <salary_min>20</salary_min>
-    <salary_max>21</salary_max>
+    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -937,24 +955,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:clearwater-at-glendora/caregiver</id>
-    <title>Caregiver</title>
-    <employer>Clearwater at Glendora</employer>
-    <description>Clearwater at Glendora is advertising a Caregiver opening in Glendora, California. Employment type: Full-time. Employer-stated pay: $18–$18.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Glendora</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/clearwater-at-glendora/caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-12</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>18.5</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:sunshine-villa-a-merrill-gardens-community/senior-living-caregiver-pm</id>
     <title>Senior Living Caregiver (PM)</title>
     <employer>Sunshine Villa, A Merrill Gardens Community</employer>
@@ -1009,6 +1009,24 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:rolling-hills-estates/assisted-living-caregiver</id>
+    <title>Assisted Living Caregiver</title>
+    <employer>Rolling Hills Estates</employer>
+    <description>Rolling Hills Estates is advertising a Assisted Living Caregiver opening in Rolling Hills Estates, California. Employment type: Part-time. Employer-stated pay: $19–$23.64/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Rolling Hills Estates</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/rolling-hills-estates/assisted-living-caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-11-11</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>23.64</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:oakmont-senior-living/caregiver-memory-care-full-time#2</id>
     <title>Caregiver, Memory Care Full Time</title>
     <employer>Oakmont Senior Living</employer>
@@ -1020,24 +1038,6 @@
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
     <apply_url>https://carejobs.now/jobs/oakmont-senior-living/caregiver-memory-care-full-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>18.5</salary_min>
-    <salary_max>19.5</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:oakmont-senior-living/caregiver-assisted-living-part-time#2</id>
-    <title>Caregiver, Assisted Living Part Time</title>
-    <employer>Oakmont Senior Living</employer>
-    <description>Oakmont Senior Living is advertising a Caregiver, Assisted Living Part Time opening in Valencia, California. Employment type: Part-time. Employer-stated pay: $18.50–$19.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Valencia</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/caregiver-assisted-living-part-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
     <publish_date>2026-11-11</publish_date>
     <salary_min>18.5</salary_min>
     <salary_max>19.5</salary_max>
@@ -1185,24 +1185,6 @@
     <publish_date>2026-11-03</publish_date>
     <salary_min>20</salary_min>
     <salary_max>23</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:stars-behavioral-health-group/transportation-clerk-youth-counselor</id>
-    <title>Transportation Clerk / Youth Counselor</title>
-    <employer>Stars Behavioral Health Group</employer>
-    <description>Stars Behavioral Health Group is advertising a Transportation Clerk / Youth Counselor opening in Torrance, California. Employment type: Full-time. Employer-stated pay: $25.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Torrance</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/stars-behavioral-health-group/transportation-clerk-youth-counselor?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-02</publish_date>
-    <salary_min>25.5</salary_min>
-    <salary_max>25.5</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
