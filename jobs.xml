@@ -1,6 +1,78 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
+    <id>carejobs:silverado/full-time-caregiver-noc#2</id>
+    <title>Full Time Caregiver (NOC)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (NOC) opening in Escondido, California. Employment type: Full-time. Employer-stated pay: $18–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Escondido</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-19</publish_date>
+    <salary_min>18</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:oakmont-senior-living/medication-technician-part-time#2</id>
+    <title>Medication Technician- Part Time</title>
+    <employer>Oakmont Senior Living</employer>
+    <description>Oakmont Senior Living is advertising a Medication Technician- Part Time opening in Chino Hills, California. Employment type: Part-time. Employer-stated pay: $17.40–$18.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Chino Hills</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-part-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-19</publish_date>
+    <salary_min>17.4</salary_min>
+    <salary_max>18.5</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:transforming-age/meadows-of-napa-valley-medication-aide</id>
+    <title>Meadows of Napa Valley - Medication Aide</title>
+    <employer>Transforming Age</employer>
+    <description>Transforming Age is advertising a Meadows of Napa Valley - Medication Aide opening in Napa, California. Employment type: Full-time. Employer-stated pay: $22–$28/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Napa</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/transforming-age/meadows-of-napa-valley-medication-aide?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-18</publish_date>
+    <salary_min>22</salary_min>
+    <salary_max>28</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/part-time-caregiver-am#3</id>
+    <title>Part Time Caregiver (AM)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Part Time Caregiver (AM) opening in Encinitas, California. Employment type: Part-time. Employer-stated pay: $18–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Encinitas</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/part-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-18</publish_date>
+    <salary_min>18</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:oakmont-senior-living/caregiver-memory-care-full-time-oakmont-of-silver-creek</id>
     <title>Caregiver - Memory Care Full Time - Oakmont of Silver Creek</title>
     <employer>Oakmont Senior Living</employer>
@@ -33,6 +105,24 @@
     <publish_date>2026-12-18</publish_date>
     <salary_min>21</salary_min>
     <salary_max>27</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:belmont-village-aliso-viejo/caregiver-assisted-living</id>
+    <title>Caregiver Assisted Living</title>
+    <employer>Belmont Village Aliso Viejo</employer>
+    <description>Belmont Village Aliso Viejo is advertising a Caregiver Assisted Living opening in Aliso Viejo, California. Employment type: Part-time. Employer-stated pay: $21–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Aliso Viejo</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/belmont-village-aliso-viejo/caregiver-assisted-living?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-18</publish_date>
+    <salary_min>21</salary_min>
+    <salary_max>22</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -109,24 +199,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:silverado/full-time-caregiver-noc</id>
-    <title>Full Time Caregiver (NOC)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (NOC) opening in Escondido, California. Employment type: Full-time. Employer-stated pay: $20–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Escondido</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-16</publish_date>
-    <salary_min>20</salary_min>
-    <salary_max>22</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:pacifica-senior-living/caregiver-part-time-escondido-ca</id>
     <title>Caregiver (Part-time) - Escondido, CA</title>
     <employer>Pacifica Senior Living</employer>
@@ -145,24 +217,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:oakmont-senior-living/medication-technician-part-time</id>
-    <title>Medication Technician- Part Time</title>
-    <employer>Oakmont Senior Living</employer>
-    <description>Oakmont Senior Living is advertising a Medication Technician- Part Time opening in Chino Hills, California. Employment type: Part-time. Employer-stated pay: $17.40–$18.25/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Chino Hills</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-part-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-16</publish_date>
-    <salary_min>17.4</salary_min>
-    <salary_max>18.25</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:milestone-retirement-communities/medication-aide#3</id>
     <title>Medication Aide</title>
     <employer>Milestone Retirement Communities</employer>
@@ -177,6 +231,42 @@
     <publish_date>2026-12-16</publish_date>
     <salary_min>19</salary_min>
     <salary_max>25</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:epic-healthcare/certified-nursing-assistant-cna-caregiver-evening-noc</id>
+    <title>Certified Nursing Assistant (CNA)/Caregiver – Evening/NOC</title>
+    <employer>Epic Healthcare</employer>
+    <description>Epic Healthcare is advertising a Certified Nursing Assistant (CNA)/Caregiver – Evening/NOC opening in Pasadena, California. Employment type: Full-time. Employer-stated pay: $19–$23/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Pasadena</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/epic-healthcare/certified-nursing-assistant-cna-caregiver-evening-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-16</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>23</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:transforming-age/almavia-of-san-francisco-resident-care-coordinator</id>
+    <title>AlmaVia of San Francisco - Resident Care Coordinator</title>
+    <employer>Transforming Age</employer>
+    <description>Transforming Age is advertising a AlmaVia of San Francisco - Resident Care Coordinator opening in San Francisco, California. Employment type: Full-time. Employer-stated pay: $27.00–$30.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Francisco</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/transforming-age/almavia-of-san-francisco-resident-care-coordinator?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-15</publish_date>
+    <salary_min>27</salary_min>
+    <salary_max>30</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -303,6 +393,24 @@
     <publish_date>2026-12-14</publish_date>
     <salary_min>20</salary_min>
     <salary_max>23.75</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:epic-healthcare/med-tech-medication-technician</id>
+    <title>Med Tech / Medication Technician</title>
+    <employer>Epic Healthcare</employer>
+    <description>Epic Healthcare is advertising a Med Tech / Medication Technician opening in Whittier, California. Employment type: Part-time. Employer-stated pay: $19–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Whittier</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/epic-healthcare/med-tech-medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-12</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -469,24 +577,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:epic-healthcare/med-tech-medication-technician</id>
-    <title>Med Tech / Medication Technician</title>
-    <employer>Epic Healthcare</employer>
-    <description>Epic Healthcare is advertising a Med Tech / Medication Technician opening in Whittier, California. Employment type: Part-time. Employer-stated pay: $19–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Whittier</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/epic-healthcare/med-tech-medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-07</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>20</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:cogir-management-usa/medication-technician-noc</id>
     <title>Medication Technician - NOC</title>
     <employer>Cogir Management, USA</employer>
@@ -555,24 +645,6 @@
     <publish_date>2026-12-04</publish_date>
     <salary_min>20.5</salary_min>
     <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:silverado/part-time-caregiver-am#2</id>
-    <title>Part Time Caregiver (AM)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Part Time Caregiver (AM) opening in Encinitas, California. Employment type: Part-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Encinitas</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/part-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-03</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>24</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -822,24 +894,6 @@
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
     <apply_url>https://carejobs.now/jobs/belmont-village-aliso-viejo/caregiver-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-24</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>22</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:belmont-village-aliso-viejo/caregiver-assisted-living</id>
-    <title>Caregiver Assisted Living</title>
-    <employer>Belmont Village Aliso Viejo</employer>
-    <description>Belmont Village Aliso Viejo is advertising a Caregiver Assisted Living opening in Aliso Viejo, California. Employment type: Part-time. Employer-stated pay: $21–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Aliso Viejo</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/belmont-village-aliso-viejo/caregiver-assisted-living?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
     <publish_date>2026-11-24</publish_date>
     <salary_min>21</salary_min>
     <salary_max>22</salary_max>
@@ -1239,24 +1293,6 @@
     <publish_date>2026-11-05</publish_date>
     <salary_min>19</salary_min>
     <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:gallaher-signature-living/medication-technician-500-sign-on-bonus</id>
-    <title>Medication Technician ($500 sign-on bonus)</title>
-    <employer>Gallaher Signature Living</employer>
-    <description>Gallaher Signature Living is advertising a Medication Technician ($500 sign-on bonus) opening in Covina, California. Employment type: Full-time. Employer-stated pay: $20–$23/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Covina</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/gallaher-signature-living/medication-technician-500-sign-on-bonus?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-03</publish_date>
-    <salary_min>20</salary_min>
-    <salary_max>23</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
