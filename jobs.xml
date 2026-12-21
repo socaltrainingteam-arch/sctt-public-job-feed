@@ -73,6 +73,42 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:mbk-senior-living/caregiver-pm-shift</id>
+    <title>Caregiver - PM Shift</title>
+    <employer>MBK Senior Living</employer>
+    <description>MBK Senior Living is advertising a Caregiver - PM Shift opening in Elk Grove: The Commons at Elk Grove, California. Employment type: Part-time. Employer-stated pay: $18.50–$19.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Elk Grove: The Commons at Elk Grove</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/mbk-senior-living/caregiver-pm-shift?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-18</publish_date>
+    <salary_min>18.5</salary_min>
+    <salary_max>19.5</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:mbk-senior-living/caregiver-noc-shift-friday-saturday</id>
+    <title>Caregiver - Noc Shift - Friday &amp; Saturday</title>
+    <employer>MBK Senior Living</employer>
+    <description>MBK Senior Living is advertising a Caregiver - Noc Shift - Friday &amp; Saturday opening in Elk Grove: The Commons at Elk Grove, California. Employment type: Part-time. Employer-stated pay: $19.00–$20.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Elk Grove: The Commons at Elk Grove</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/mbk-senior-living/caregiver-noc-shift-friday-saturday?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-18</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>20</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:evolve-treatment-centers/residential-counselor-full-time-part-time</id>
     <title>Residential Counselor - Full Time/Part Time</title>
     <employer>Evolve Treatment Centers</employer>
@@ -1401,24 +1437,6 @@
     <publish_date>2026-11-09</publish_date>
     <salary_min>18</salary_min>
     <salary_max>20</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:chancellor-health-care/medication-aide-assisted-living-memory-care</id>
-    <title>Medication Aide- Assisted Living &amp; Memory Care</title>
-    <employer>Chancellor Health Care</employer>
-    <description>Chancellor Health Care is advertising a Medication Aide- Assisted Living &amp; Memory Care opening in Napa, California. Employment type: Full-time. Employer-stated pay: $19.13–$25.34/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Napa</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/chancellor-health-care/medication-aide-assisted-living-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-06</publish_date>
-    <salary_min>19.13</salary_min>
-    <salary_max>25.34</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
