@@ -1,6 +1,60 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
+    <id>carejobs:silverado/full-time-caregiver-noc</id>
+    <title>Full Time Caregiver (NOC)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (NOC) opening in Encinitas, California. Employment type: Full-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Encinitas</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=ed53f4ed-d83c-48ad-a2de-723552f05eeb</apply_url>
+    <publish_date>2026-12-22</publish_date>
+    <salary_min>22</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:clearwater-living/caregiver</id>
+    <title>Caregiver</title>
+    <employer>Clearwater Living</employer>
+    <description>Clearwater Living is advertising a Caregiver opening in Torrance, California. Employment type: Full-time. Employer-stated pay: $19–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Torrance</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/clearwater-living/caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=edfca515-6aa6-47a6-a7be-a28388e6bf6c</apply_url>
+    <publish_date>2026-12-21</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>20</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:adventist-health/medication-technician-extended-care-part-time-night-shift</id>
+    <title>Medication Technician (Extended Care) - Part Time, Night Shift</title>
+    <employer>Adventist Health</employer>
+    <description>Adventist Health is advertising a Medication Technician (Extended Care) - Part Time, Night Shift opening in Yuba City, California. Employment type: Full-time. Employer-stated pay: $25–$29.56/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Yuba City</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/adventist-health/medication-technician-extended-care-part-time-night-shift?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-21</publish_date>
+    <salary_min>25</salary_min>
+    <salary_max>29.56</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:silverado/full-time-caregiver-pm</id>
     <title>Full Time Caregiver (PM)</title>
     <employer>Silverado</employer>
@@ -235,24 +289,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:silverado/full-time-caregiver-am</id>
-    <title>Full Time Caregiver (AM)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (AM) opening in Costa Mesa, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Costa Mesa</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=a1df05e8-6f8b-4e17-9837-dfaedac2dba7</apply_url>
-    <publish_date>2026-12-16</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>24</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:pacifica-senior-living/caregiver-part-time-escondido-ca</id>
     <title>Caregiver (Part-time) - Escondido, CA</title>
     <employer>Pacifica Senior Living</employer>
@@ -469,24 +505,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:mbk-senior-living/medication-technician-prn</id>
-    <title>Medication Technician - PRN</title>
-    <employer>MBK Senior Living</employer>
-    <description>MBK Senior Living is advertising a Medication Technician - PRN opening in Corona: Estancia Del Sol, California. Employment type: Part-time. Employer-stated pay: $20.00–$22.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Corona: Estancia Del Sol</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/mbk-senior-living/medication-technician-prn?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=786a8145-a689-409d-bae1-312ea51f76a1</apply_url>
-    <publish_date>2026-12-14</publish_date>
-    <salary_min>20</salary_min>
-    <salary_max>22</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:gallaher-signature-living/medication-technician</id>
     <title>Medication Technician</title>
     <employer>Gallaher Signature Living</employer>
@@ -555,6 +573,24 @@
     <publish_date>2026-12-10</publish_date>
     <salary_min>26</salary_min>
     <salary_max>27</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:belmont-village-san-ramon/caregiver-assisted-living</id>
+    <title>Caregiver Assisted Living</title>
+    <employer>Belmont Village San Ramon</employer>
+    <description>Belmont Village San Ramon is advertising a Caregiver Assisted Living opening in San Ramon, California. Employment type: Part-time. Employer-stated pay: $19–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Ramon</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/belmont-village-san-ramon/caregiver-assisted-living?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-10</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>22</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -685,24 +721,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:clearwater-living/caregiver</id>
-    <title>Caregiver</title>
-    <employer>Clearwater Living</employer>
-    <description>Clearwater Living is advertising a Caregiver opening in San Jose, California. Employment type: Full-time. Employer-stated pay: $21–$23/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Jose</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/clearwater-living/caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=e9226c6d-c926-4dfb-b0a0-ba63d165316e</apply_url>
-    <publish_date>2026-12-08</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>23</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:transforming-age/almavia-of-san-rafael-resident-care-coordinator</id>
     <title>AlmaVia of San Rafael - Resident Care Coordinator</title>
     <employer>Transforming Age</employer>
@@ -771,42 +789,6 @@
     <publish_date>2026-12-04</publish_date>
     <salary_min>21</salary_min>
     <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:belmont-village-san-jose/caregiver-private-care</id>
-    <title>Caregiver Private Care</title>
-    <employer>Belmont Village San Jose</employer>
-    <description>Belmont Village San Jose is advertising a Caregiver Private Care opening in San Jose, California. Employment type: Full-time. Employer-stated pay: $20.50–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Jose</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/belmont-village-san-jose/caregiver-private-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-04</publish_date>
-    <salary_min>20.5</salary_min>
-    <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:stars-behavioral-health-group/youth-counselor</id>
-    <title>Youth Counselor</title>
-    <employer>Stars Behavioral Health Group</employer>
-    <description>Stars Behavioral Health Group is advertising a Youth Counselor opening in Torrance, California. Employment type: Full-time. Employer-stated pay: $26.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Torrance</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/stars-behavioral-health-group/youth-counselor?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=abcdecdc-da4c-43af-aa4a-26f6f30468ce</apply_url>
-    <publish_date>2026-12-03</publish_date>
-    <salary_min>26.5</salary_min>
-    <salary_max>26.5</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1383,6 +1365,24 @@
     <publish_date>2026-11-11</publish_date>
     <salary_min>18.5</salary_min>
     <salary_max>20</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:chancellor-health-care/medication-aide-assisted-living-memory-care</id>
+    <title>Medication Aide- Assisted Living &amp; Memory Care</title>
+    <employer>Chancellor Health Care</employer>
+    <description>Chancellor Health Care is advertising a Medication Aide- Assisted Living &amp; Memory Care opening in Napa, California. Employment type: Full-time. Employer-stated pay: $19.13–$25.34/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Napa</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/chancellor-health-care/medication-aide-assisted-living-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-11-11</publish_date>
+    <salary_min>19.13</salary_min>
+    <salary_max>25.34</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
