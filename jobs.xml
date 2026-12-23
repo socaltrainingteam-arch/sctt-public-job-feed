@@ -1,38 +1,92 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
-    <id>carejobs:silverado/full-time-caregiver-noc</id>
-    <title>Full Time Caregiver (NOC)</title>
+    <id>carejobs:silverado/part-time-caregiver-pm</id>
+    <title>Part Time Caregiver (PM)</title>
     <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (NOC) opening in Encinitas, California. Employment type: Full-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Encinitas</city>
+    <description>Silverado is advertising a Part Time Caregiver (PM) opening in Costa Mesa, California. Employment type: Part-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Costa Mesa</city>
     <state>California</state>
     <country>United States</country>
-    <job_type>Full-time</job_type>
+    <job_type>Part-time</job_type>
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=ed53f4ed-d83c-48ad-a2de-723552f05eeb</apply_url>
+    <apply_url>https://carejobs.now/jobs/silverado/part-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=25132f49-82df-46d3-820b-0eeade3afe13</apply_url>
     <publish_date>2026-12-22</publish_date>
-    <salary_min>22</salary_min>
+    <salary_min>21</salary_min>
     <salary_max>24</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:clearwater-living/caregiver</id>
-    <title>Caregiver</title>
-    <employer>Clearwater Living</employer>
-    <description>Clearwater Living is advertising a Caregiver opening in Torrance, California. Employment type: Full-time. Employer-stated pay: $19–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Torrance</city>
+    <id>carejobs:integral-senior-living/full-time-memory-care-caregiver-thursday-monday-3pm-11pm-santa-barbara-ca</id>
+    <title>Full Time Memory Care Caregiver (Thursday-Monday) 3pm-11pm - Santa Barbara, CA</title>
+    <employer>Integral Senior Living</employer>
+    <description>Integral Senior Living is advertising a Full Time Memory Care Caregiver (Thursday-Monday) 3pm-11pm - Santa Barbara, CA opening in Santa Barbara, California. Employment type: Full-time. Employer-stated pay: $23–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Santa Barbara</city>
     <state>California</state>
     <country>United States</country>
     <job_type>Full-time</job_type>
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/clearwater-living/caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=edfca515-6aa6-47a6-a7be-a28388e6bf6c</apply_url>
-    <publish_date>2026-12-21</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>20</salary_max>
+    <apply_url>https://carejobs.now/jobs/integral-senior-living/full-time-memory-care-caregiver-thursday-monday-3pm-11pm-santa-barbara-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-22</publish_date>
+    <salary_min>23</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:health-group/lead-caregiver</id>
+    <title>Lead Caregiver</title>
+    <employer>Health Group</employer>
+    <description>Health Group is advertising a Lead Caregiver opening in El Monte, California. Employment type: Full-time. Employer-stated pay: $21–$23/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>El Monte</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/health-group/lead-caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-22</publish_date>
+    <salary_min>21</salary_min>
+    <salary_max>23</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:belmont-village-san-jose/caregiver-memory-care</id>
+    <title>Caregiver Memory Care</title>
+    <employer>Belmont Village San Jose</employer>
+    <description>Belmont Village San Jose is advertising a Caregiver Memory Care opening in San Jose, California. Employment type: Full-time. Employer-stated pay: $20.50–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Jose</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/belmont-village-san-jose/caregiver-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-22</publish_date>
+    <salary_min>20.5</salary_min>
+    <salary_max>21</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:belmont-village-aliso-viejo/caregiver-memory-care</id>
+    <title>Caregiver Memory Care</title>
+    <employer>Belmont Village Aliso Viejo</employer>
+    <description>Belmont Village Aliso Viejo is advertising a Caregiver Memory Care opening in Aliso Viejo, California. Employment type: Part-time. Employer-stated pay: $21–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Aliso Viejo</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/belmont-village-aliso-viejo/caregiver-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-22</publish_date>
+    <salary_min>21</salary_min>
+    <salary_max>22</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -307,24 +361,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:oakmont-senior-living/medication-technician-full-time</id>
-    <title>Medication Technician - Full Time</title>
-    <employer>Oakmont Senior Living</employer>
-    <description>Oakmont Senior Living is advertising a Medication Technician - Full Time opening in Brea, California. Employment type: Full-time. Employer-stated pay: $19.00–$21.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Brea</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-full-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=04b4c150-ca15-448c-81a1-7007ce6a7a0e</apply_url>
-    <publish_date>2026-12-16</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:epic-healthcare/certified-nursing-assistant-cna-caregiver-evening-noc</id>
     <title>Certified Nursing Assistant (CNA)/Caregiver – Evening/NOC</title>
     <employer>Epic Healthcare</employer>
@@ -555,6 +591,24 @@
     <publish_date>2026-12-12</publish_date>
     <salary_min>19</salary_min>
     <salary_max>20</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:oakmont-senior-living/medication-technician-full-time</id>
+    <title>Medication Technician - Full Time</title>
+    <employer>Oakmont Senior Living</employer>
+    <description>Oakmont Senior Living is advertising a Medication Technician - Full Time opening in Pleasanton, California. Employment type: Full-time. Employer-stated pay: $18.75–$23/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Pleasanton</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-full-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=9e7ec3ce-a7a2-482f-8330-e328e9b125e1</apply_url>
+    <publish_date>2026-12-10</publish_date>
+    <salary_min>18.75</salary_min>
+    <salary_max>23</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1005,42 +1059,6 @@
     <publish_date>2026-11-24</publish_date>
     <salary_min>21</salary_min>
     <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:belmont-village-san-jose/caregiver-memory-care</id>
-    <title>Caregiver Memory Care</title>
-    <employer>Belmont Village San Jose</employer>
-    <description>Belmont Village San Jose is advertising a Caregiver Memory Care opening in San Jose, California. Employment type: Full-time. Employer-stated pay: $20.50–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Jose</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/belmont-village-san-jose/caregiver-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-24</publish_date>
-    <salary_min>20.5</salary_min>
-    <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:belmont-village-aliso-viejo/caregiver-memory-care</id>
-    <title>Caregiver Memory Care</title>
-    <employer>Belmont Village Aliso Viejo</employer>
-    <description>Belmont Village Aliso Viejo is advertising a Caregiver Memory Care opening in Aliso Viejo, California. Employment type: Part-time. Employer-stated pay: $21–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Aliso Viejo</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/belmont-village-aliso-viejo/caregiver-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-24</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>22</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
