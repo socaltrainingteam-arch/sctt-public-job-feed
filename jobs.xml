@@ -1,6 +1,78 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
+    <id>carejobs:silverado/full-time-caregiver-am</id>
+    <title>Full Time Caregiver (AM)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (AM) opening in Brea, California. Employment type: Full-time. Employer-stated pay: $19–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Brea</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=1a74d032-be6d-49f5-b1d8-89b5f2f8f863</apply_url>
+    <publish_date>2026-12-23</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:mbk-senior-living/pt-medication-technician</id>
+    <title>PT Medication Technician</title>
+    <employer>MBK Senior Living</employer>
+    <description>MBK Senior Living is advertising a PT Medication Technician opening in Stockton: The Commons on Thornton, California. Employment type: Part-time. Employer-stated pay: $20.00–$22.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Stockton: The Commons on Thornton</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/mbk-senior-living/pt-medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-23</publish_date>
+    <salary_min>20</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:mbk-senior-living/ft-medication-technician</id>
+    <title>FT Medication Technician</title>
+    <employer>MBK Senior Living</employer>
+    <description>MBK Senior Living is advertising a FT Medication Technician opening in Stockton: The Commons on Thornton, California. Employment type: Full-time. Employer-stated pay: $20.00–$22.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Stockton: The Commons on Thornton</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/mbk-senior-living/ft-medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-23</publish_date>
+    <salary_min>20</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:transforming-age/almavia-of-camarillo-resident-assistant-saturday-sunday-pm-shift</id>
+    <title>AlmaVia of Camarillo - Resident Assistant (Saturday/Sunday, PM shift)</title>
+    <employer>Transforming Age</employer>
+    <description>Transforming Age is advertising a AlmaVia of Camarillo - Resident Assistant (Saturday/Sunday, PM shift) opening in Camarillo, California. Employment type: Part-time. Employer-stated pay: $18.58–$19.58/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Camarillo</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/transforming-age/almavia-of-camarillo-resident-assistant-saturday-sunday-pm-shift?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-22</publish_date>
+    <salary_min>18.58</salary_min>
+    <salary_max>19.58</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:silverado/part-time-caregiver-pm</id>
     <title>Part Time Caregiver (PM)</title>
     <employer>Silverado</employer>
@@ -609,24 +681,6 @@
     <publish_date>2026-12-10</publish_date>
     <salary_min>18.75</salary_min>
     <salary_max>23</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:fair-oaks-estates/residential-care-coordinator-rcc-at-privately-owned-assisted-living-community-in</id>
-    <title>Residential Care Coordinator (RCC) at Privately Owned Assisted Living Community in Carmichael, CA</title>
-    <employer>Fair Oaks Estates</employer>
-    <description>Fair Oaks Estates is advertising a Residential Care Coordinator (RCC) at Privately Owned Assisted Living Community in Carmichael, CA opening in Carmichael, California. Employment type: Full-time. Employer-stated pay: $26–$27/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Carmichael</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/fair-oaks-estates/residential-care-coordinator-rcc-at-privately-owned-assisted-living-community-in?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-10</publish_date>
-    <salary_min>26</salary_min>
-    <salary_max>27</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1437,24 +1491,6 @@
     <publish_date>2026-11-11</publish_date>
     <salary_min>24</salary_min>
     <salary_max>25</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:cornerstone-caregiving/caregiver-needed-in-memory-care</id>
-    <title>Caregiver Needed in Memory Care</title>
-    <employer>Cornerstone Caregiving</employer>
-    <description>Cornerstone Caregiving is advertising a Caregiver Needed in Memory Care opening in San Diego, California. Employment type: Part-time. Employer-stated pay: $18–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Diego</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/cornerstone-caregiving/caregiver-needed-in-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=0cd11a1b-427c-440d-aa87-c5c080553cc6</apply_url>
-    <publish_date>2026-11-09</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
