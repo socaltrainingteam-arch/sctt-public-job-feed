@@ -73,24 +73,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:silverado/part-time-caregiver-pm</id>
-    <title>Part Time Caregiver (PM)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Part Time Caregiver (PM) opening in Costa Mesa, California. Employment type: Part-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Costa Mesa</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/part-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=25132f49-82df-46d3-820b-0eeade3afe13</apply_url>
-    <publish_date>2026-12-22</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>24</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:integral-senior-living/full-time-memory-care-caregiver-thursday-monday-3pm-11pm-santa-barbara-ca</id>
     <title>Full Time Memory Care Caregiver (Thursday-Monday) 3pm-11pm - Santa Barbara, CA</title>
     <employer>Integral Senior Living</employer>
@@ -159,24 +141,6 @@
     <publish_date>2026-12-22</publish_date>
     <salary_min>21</salary_min>
     <salary_max>22</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:adventist-health/medication-technician-extended-care-part-time-night-shift</id>
-    <title>Medication Technician (Extended Care) - Part Time, Night Shift</title>
-    <employer>Adventist Health</employer>
-    <description>Adventist Health is advertising a Medication Technician (Extended Care) - Part Time, Night Shift opening in Yuba City, California. Employment type: Full-time. Employer-stated pay: $25–$29.56/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Yuba City</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/adventist-health/medication-technician-extended-care-part-time-night-shift?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-21</publish_date>
-    <salary_min>25</salary_min>
-    <salary_max>29.56</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1297,6 +1261,24 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:integral-senior-living/caregiver-part-time-fountain-valley-ca</id>
+    <title>Caregiver Part time - Fountain Valley, CA</title>
+    <employer>Integral Senior Living</employer>
+    <description>Integral Senior Living is advertising a Caregiver Part time - Fountain Valley, CA opening in Fountain Valley, California. Employment type: Part-time. Employer-stated pay: $18–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Fountain Valley</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/integral-senior-living/caregiver-part-time-fountain-valley-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-11-13</publish_date>
+    <salary_min>18</salary_min>
+    <salary_max>20</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:glen-park-senior-living/medtech-caregiver</id>
     <title>MedTech/Caregiver</title>
     <employer>Glen Park Senior Living</employer>
@@ -1491,6 +1473,24 @@
     <publish_date>2026-11-11</publish_date>
     <salary_min>24</salary_min>
     <salary_max>25</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:cornerstone-caregiving/caregiver-needed-in-memory-care</id>
+    <title>Caregiver Needed in Memory Care</title>
+    <employer>Cornerstone Caregiving</employer>
+    <description>Cornerstone Caregiving is advertising a Caregiver Needed in Memory Care opening in San Diego, California. Employment type: Part-time. Employer-stated pay: $18–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Diego</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/cornerstone-caregiving/caregiver-needed-in-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=0cd11a1b-427c-440d-aa87-c5c080553cc6</apply_url>
+    <publish_date>2026-11-10</publish_date>
+    <salary_min>18</salary_min>
+    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
