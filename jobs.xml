@@ -1,20 +1,56 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
-    <id>carejobs:silverado/full-time-caregiver-am</id>
-    <title>Full Time Caregiver (AM)</title>
+    <id>carejobs:silverado/full-time-caregiver-pm</id>
+    <title>Full Time Caregiver (PM)</title>
     <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (AM) opening in Brea, California. Employment type: Full-time. Employer-stated pay: $19–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Brea</city>
+    <description>Silverado is advertising a Full Time Caregiver (PM) opening in San Juan Capistrano, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Juan Capistrano</city>
     <state>California</state>
     <country>United States</country>
     <job_type>Full-time</job_type>
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=1a74d032-be6d-49f5-b1d8-89b5f2f8f863</apply_url>
-    <publish_date>2026-12-23</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>22</salary_max>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=cac58f85-e182-4264-a602-8763af56ffcc</apply_url>
+    <publish_date>2026-12-25</publish_date>
+    <salary_min>21</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/full-time-caregiver-noc</id>
+    <title>Full Time Caregiver (NOC)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (NOC) opening in San Juan Capistrano, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Juan Capistrano</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=9edc9361-f755-48f8-bc46-d76b13fec661</apply_url>
+    <publish_date>2026-12-25</publish_date>
+    <salary_min>21</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/full-time-caregiver-am</id>
+    <title>Full Time Caregiver (AM)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (AM) opening in San Juan Capistrano, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Juan Capistrano</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=c1d73654-7718-4846-ba61-fb574b8cafce</apply_url>
+    <publish_date>2026-12-25</publish_date>
+    <salary_min>21</salary_min>
+    <salary_max>24</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -141,24 +177,6 @@
     <publish_date>2026-12-22</publish_date>
     <salary_min>21</salary_min>
     <salary_max>22</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:silverado/full-time-caregiver-pm</id>
-    <title>Full Time Caregiver (PM)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (PM) opening in Costa Mesa, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Costa Mesa</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=7654ba22-ae6d-4794-bf5f-9a628acb0ed1</apply_url>
-    <publish_date>2026-12-19</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>24</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1369,60 +1387,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:oakmont-senior-living/caregiver-memory-care-full-time#2</id>
-    <title>Caregiver, Memory Care Full Time</title>
-    <employer>Oakmont Senior Living</employer>
-    <description>Oakmont Senior Living is advertising a Caregiver, Memory Care Full Time opening in Valencia, California. Employment type: Full-time. Employer-stated pay: $18.50–$19.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Valencia</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/caregiver-memory-care-full-time?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>18.5</salary_min>
-    <salary_max>19.5</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:mbk-senior-living/caregiver-pt-pm-memory-care</id>
-    <title>Caregiver PT PM - Memory Care</title>
-    <employer>MBK Senior Living</employer>
-    <description>MBK Senior Living is advertising a Caregiver PT PM - Memory Care opening in La Mesa: The Montera, California. Employment type: Part-time. Employer-stated pay: $18.00–$19.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>La Mesa: The Montera</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/mbk-senior-living/caregiver-pt-pm-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>19</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:epic-healthcare/caregiver-or-carestaff-chatsworth</id>
-    <title>Caregiver or Carestaff (Chatsworth)</title>
-    <employer>Epic Healthcare</employer>
-    <description>Epic Healthcare is advertising a Caregiver or Carestaff (Chatsworth) opening in Los Angeles, California. Employment type: Full-time. Employer-stated pay: $18.50–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Los Angeles</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/epic-healthcare/caregiver-or-carestaff-chatsworth?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>18.5</salary_min>
-    <salary_max>20</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:chancellor-health-care/medication-aide-assisted-living-memory-care</id>
     <title>Medication Aide- Assisted Living &amp; Memory Care</title>
     <employer>Chancellor Health Care</employer>
@@ -1473,24 +1437,6 @@
     <publish_date>2026-11-11</publish_date>
     <salary_min>24</salary_min>
     <salary_max>25</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:cornerstone-caregiving/caregiver-needed-in-memory-care</id>
-    <title>Caregiver Needed in Memory Care</title>
-    <employer>Cornerstone Caregiving</employer>
-    <description>Cornerstone Caregiving is advertising a Caregiver Needed in Memory Care opening in San Diego, California. Employment type: Part-time. Employer-stated pay: $18–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Diego</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/cornerstone-caregiving/caregiver-needed-in-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=0cd11a1b-427c-440d-aa87-c5c080553cc6</apply_url>
-    <publish_date>2026-11-10</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
