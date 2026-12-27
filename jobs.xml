@@ -775,6 +775,24 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:integral-senior-living/full-time-caregiver-san-francisco-ca</id>
+    <title>Full Time Caregiver - San Francisco, CA</title>
+    <employer>Integral Senior Living</employer>
+    <description>Integral Senior Living is advertising a Full Time Caregiver - San Francisco, CA opening in San Francisco, California. Employment type: Full-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Francisco</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/integral-senior-living/full-time-caregiver-san-francisco-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-08</publish_date>
+    <salary_min>22</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:epic-healthcare/medication-technician-menifee</id>
     <title>Medication Technician (Menifee)</title>
     <employer>Epic Healthcare</employer>
@@ -1315,128 +1333,20 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:sunshine-villa-a-merrill-gardens-community/senior-living-caregiver-pm</id>
-    <title>Senior Living Caregiver (PM)</title>
-    <employer>Sunshine Villa, A Merrill Gardens Community</employer>
-    <description>Sunshine Villa, A Merrill Gardens Community is advertising a Senior Living Caregiver (PM) opening in Santa Cruz, California. Employment type: Full-time. Employer-stated pay: $19–$23.64/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Santa Cruz</city>
+    <id>carejobs:epic-healthcare/caregiver-or-carestaff-chatsworth</id>
+    <title>Caregiver or Carestaff (Chatsworth)</title>
+    <employer>Epic Healthcare</employer>
+    <description>Epic Healthcare is advertising a Caregiver or Carestaff (Chatsworth) opening in Los Angeles, California. Employment type: Full-time. Employer-stated pay: $18.50–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Los Angeles</city>
     <state>California</state>
     <country>United States</country>
     <job_type>Full-time</job_type>
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/sunshine-villa-a-merrill-gardens-community/senior-living-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>23.64</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:sunshine-villa-a-merrill-gardens-community/senior-living-caregiver-noc</id>
-    <title>Senior Living Caregiver (NOC)</title>
-    <employer>Sunshine Villa, A Merrill Gardens Community</employer>
-    <description>Sunshine Villa, A Merrill Gardens Community is advertising a Senior Living Caregiver (NOC) opening in Santa Cruz, California. Employment type: Full-time. Employer-stated pay: $19–$23.64/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Santa Cruz</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/sunshine-villa-a-merrill-gardens-community/senior-living-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>23.64</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:rolling-hills-estates/memory-care-caregiver</id>
-    <title>Memory Care Caregiver</title>
-    <employer>Rolling Hills Estates</employer>
-    <description>Rolling Hills Estates is advertising a Memory Care Caregiver opening in Rolling Hills Estates, California. Employment type: Part-time. Employer-stated pay: $19–$23.64/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Rolling Hills Estates</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/rolling-hills-estates/memory-care-caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>23.64</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:rolling-hills-estates/assisted-living-caregiver</id>
-    <title>Assisted Living Caregiver</title>
-    <employer>Rolling Hills Estates</employer>
-    <description>Rolling Hills Estates is advertising a Assisted Living Caregiver opening in Rolling Hills Estates, California. Employment type: Part-time. Employer-stated pay: $19–$23.64/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Rolling Hills Estates</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/rolling-hills-estates/assisted-living-caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>23.64</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:chancellor-health-care/medication-aide-assisted-living-memory-care</id>
-    <title>Medication Aide- Assisted Living &amp; Memory Care</title>
-    <employer>Chancellor Health Care</employer>
-    <description>Chancellor Health Care is advertising a Medication Aide- Assisted Living &amp; Memory Care opening in Napa, California. Employment type: Full-time. Employer-stated pay: $19.13–$25.34/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Napa</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/chancellor-health-care/medication-aide-assisted-living-memory-care?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>19.13</salary_min>
-    <salary_max>25.34</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:chancellor-health-care/caregiver-assisted-living-and-memory-care-pt</id>
-    <title>Caregiver - Assisted Living and Memory Care. PT</title>
-    <employer>Chancellor Health Care</employer>
-    <description>Chancellor Health Care is advertising a Caregiver - Assisted Living and Memory Care. PT opening in Napa, California. Employment type: Part-time. Employer-stated pay: $18.63–$22.35/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Napa</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/chancellor-health-care/caregiver-assisted-living-and-memory-care-pt?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>18.63</salary_min>
-    <salary_max>22.35</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:belmont-village-sabre-springs/medication-technician</id>
-    <title>Medication Technician</title>
-    <employer>Belmont Village Sabre Springs</employer>
-    <description>Belmont Village Sabre Springs is advertising a Medication Technician opening in San Diego, California. Employment type: Part-time. Employer-stated pay: $24–$25/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Diego</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/belmont-village-sabre-springs/medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-11</publish_date>
-    <salary_min>24</salary_min>
-    <salary_max>25</salary_max>
+    <apply_url>https://carejobs.now/jobs/epic-healthcare/caregiver-or-carestaff-chatsworth?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-11-12</publish_date>
+    <salary_min>18.5</salary_min>
+    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
