@@ -667,6 +667,24 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:integral-senior-living/part-time-noc-caregiver-kentfield-ca</id>
+    <title>Part Time NOC Caregiver - Kentfield, CA</title>
+    <employer>Integral Senior Living</employer>
+    <description>Integral Senior Living is advertising a Part Time NOC Caregiver - Kentfield, CA opening in Kentfield, California. Employment type: Part-time. Employer-stated pay: $22.33–$25.13/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Kentfield</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/integral-senior-living/part-time-noc-caregiver-kentfield-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-10</publish_date>
+    <salary_min>22.33</salary_min>
+    <salary_max>25.13</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:belmont-village-san-ramon/caregiver-assisted-living</id>
     <title>Caregiver Assisted Living</title>
     <employer>Belmont Village San Ramon</employer>
@@ -1027,6 +1045,24 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:integral-senior-living/caregiver-part-time-fremont-ca</id>
+    <title>Caregiver - Part Time - Fremont, CA</title>
+    <employer>Integral Senior Living</employer>
+    <description>Integral Senior Living is advertising a Caregiver - Part Time - Fremont, CA opening in Fremont, California. Employment type: Part-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Fremont</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/integral-senior-living/caregiver-part-time-fremont-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-01</publish_date>
+    <salary_min>22</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:belmont-village-san-jose/caregiver-assisted-living</id>
     <title>Caregiver Assisted Living</title>
     <employer>Belmont Village San Jose</employer>
@@ -1310,42 +1346,6 @@
     <apply_url>https://carejobs.now/jobs/integral-senior-living/caregiver-part-time-fountain-valley-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
     <publish_date>2026-11-13</publish_date>
     <salary_min>18</salary_min>
-    <salary_max>20</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:glen-park-senior-living/medtech-caregiver</id>
-    <title>MedTech/Caregiver</title>
-    <employer>Glen Park Senior Living</employer>
-    <description>Glen Park Senior Living is advertising a MedTech/Caregiver opening in Glendora, California. Employment type: Full-time. Employer-stated pay: $19–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Glendora</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/glen-park-senior-living/medtech-caregiver?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-13</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>21</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:epic-healthcare/caregiver-or-carestaff-chatsworth</id>
-    <title>Caregiver or Carestaff (Chatsworth)</title>
-    <employer>Epic Healthcare</employer>
-    <description>Epic Healthcare is advertising a Caregiver or Carestaff (Chatsworth) opening in Los Angeles, California. Employment type: Full-time. Employer-stated pay: $18.50–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Los Angeles</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/epic-healthcare/caregiver-or-carestaff-chatsworth?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-12</publish_date>
-    <salary_min>18.5</salary_min>
     <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
