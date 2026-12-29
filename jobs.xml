@@ -4,16 +4,34 @@
     <id>carejobs:silverado/full-time-caregiver-pm</id>
     <title>Full Time Caregiver (PM)</title>
     <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (PM) opening in San Juan Capistrano, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Juan Capistrano</city>
+    <description>Silverado is advertising a Full Time Caregiver (PM) opening in Tustin, California. Employment type: Full-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Tustin</city>
     <state>California</state>
     <country>United States</country>
     <job_type>Full-time</job_type>
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=cac58f85-e182-4264-a602-8763af56ffcc</apply_url>
-    <publish_date>2026-12-25</publish_date>
-    <salary_min>21</salary_min>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=8e788903-73ba-428d-845d-179ba9c0ceb3</apply_url>
+    <publish_date>2026-12-28</publish_date>
+    <salary_min>22</salary_min>
+    <salary_max>24</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/full-time-caregiver-am</id>
+    <title>Full Time Caregiver (AM)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (AM) opening in Tustin, California. Employment type: Full-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Tustin</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=b82bde69-ab96-4f09-9007-4c06157b5872</apply_url>
+    <publish_date>2026-12-28</publish_date>
+    <salary_min>22</salary_min>
     <salary_max>24</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
@@ -30,24 +48,6 @@
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
     <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=9edc9361-f755-48f8-bc46-d76b13fec661</apply_url>
-    <publish_date>2026-12-25</publish_date>
-    <salary_min>21</salary_min>
-    <salary_max>24</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:silverado/full-time-caregiver-am</id>
-    <title>Full Time Caregiver (AM)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (AM) opening in San Juan Capistrano, California. Employment type: Full-time. Employer-stated pay: $21–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Juan Capistrano</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=c1d73654-7718-4846-ba61-fb574b8cafce</apply_url>
     <publish_date>2026-12-25</publish_date>
     <salary_min>21</salary_min>
     <salary_max>24</salary_max>
@@ -573,24 +573,6 @@
     <publish_date>2026-12-15</publish_date>
     <salary_min>18.29</salary_min>
     <salary_max>20.12</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:san-diego-youth-services/overnight-residential-counselor</id>
-    <title>Overnight Residential Counselor</title>
-    <employer>San Diego Youth Services</employer>
-    <description>San Diego Youth Services is advertising a Overnight Residential Counselor opening in San Diego, California. Employment type: Full-time. Employer-stated pay: $19–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>San Diego</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/san-diego-youth-services/overnight-residential-counselor?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-12-14</publish_date>
-    <salary_min>19</salary_min>
-    <salary_max>21</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1243,6 +1225,24 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
+    <id>carejobs:integral-senior-living/caregiver-full-time-noc-shift-fountain-valley-ca</id>
+    <title>Caregiver Full Time-NOC shift - Fountain Valley, CA</title>
+    <employer>Integral Senior Living</employer>
+    <description>Integral Senior Living is advertising a Caregiver Full Time-NOC shift - Fountain Valley, CA opening in Fountain Valley, California. Employment type: Full-time. Employer-stated pay: $18–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Fountain Valley</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/integral-senior-living/caregiver-full-time-noc-shift-fountain-valley-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-11-18</publish_date>
+    <salary_min>18</salary_min>
+    <salary_max>20</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:silverado/part-time-caregiver-multiple-shifts</id>
     <title>Part Time Caregiver (Multiple Shifts)</title>
     <employer>Silverado</employer>
@@ -1329,24 +1329,6 @@
     <publish_date>2026-11-16</publish_date>
     <salary_min>25.24</salary_min>
     <salary_max>25.24</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:integral-senior-living/caregiver-part-time-fountain-valley-ca</id>
-    <title>Caregiver Part time - Fountain Valley, CA</title>
-    <employer>Integral Senior Living</employer>
-    <description>Integral Senior Living is advertising a Caregiver Part time - Fountain Valley, CA opening in Fountain Valley, California. Employment type: Part-time. Employer-stated pay: $18–$20/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Fountain Valley</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/integral-senior-living/caregiver-part-time-fountain-valley-ca?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-13</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
