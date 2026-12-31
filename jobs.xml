@@ -1,6 +1,114 @@
 <?xml version='1.0' encoding='utf-8'?>
 <jobs>
   <job>
+    <id>carejobs:oakmont-senior-living/medication-technician-part-time-am#5</id>
+    <title>Medication Technician - Part time- AM</title>
+    <employer>Oakmont Senior Living</employer>
+    <description>Oakmont Senior Living is advertising a Medication Technician - Part time- AM opening in Shingle Springs, California. Employment type: Part-time. Employer-stated pay: $18.00–$18.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Shingle Springs</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-part-time-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-31</publish_date>
+    <salary_min>18</salary_min>
+    <salary_max>18.5</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:merakey/lead-direct-support-professional</id>
+    <title>Lead Direct Support Professional</title>
+    <employer>Merakey</employer>
+    <description>Merakey is advertising a Lead Direct Support Professional opening in Sheridan, California. Employment type: Full-time. Employer-stated pay: $29–$31/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Sheridan</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/merakey/lead-direct-support-professional?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=ae5896f9-74af-4045-8ebf-267b42595ce0</apply_url>
+    <publish_date>2026-12-31</publish_date>
+    <salary_min>29</salary_min>
+    <salary_max>31</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:lcs-life-care-services/medication-technician</id>
+    <title>Medication Technician</title>
+    <employer>LCS (Life Care Services)</employer>
+    <description>LCS (Life Care Services) is advertising a Medication Technician opening in San Diego, California. Employment type: Full-time. Employer-stated pay: $25.38–$31.08/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Diego</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/lcs-life-care-services/medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=3f7c8b5a-5286-4f30-a829-5814d92da8a2</apply_url>
+    <publish_date>2026-12-31</publish_date>
+    <salary_min>25.38</salary_min>
+    <salary_max>31.08</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/part-time-caregiver-am</id>
+    <title>Part Time Caregiver (AM)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Part Time Caregiver (AM) opening in Escondido, California. Employment type: Part-time. Employer-stated pay: $20–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Escondido</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Part-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/part-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=191e0e47-857f-4d54-8c92-4fe543ac486d</apply_url>
+    <publish_date>2026-12-30</publish_date>
+    <salary_min>20</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/full-time-caregiver-noc</id>
+    <title>Full Time Caregiver (NOC)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (NOC) opening in Escondido, California. Employment type: Full-time. Employer-stated pay: $20–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Escondido</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=8c96dcaa-d289-499d-bb13-392a0653ab78</apply_url>
+    <publish_date>2026-12-30</publish_date>
+    <salary_min>20</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:silverado/full-time-caregiver-am</id>
+    <title>Full Time Caregiver (AM)</title>
+    <employer>Silverado</employer>
+    <description>Silverado is advertising a Full Time Caregiver (AM) opening in Escondido, California. Employment type: Full-time. Employer-stated pay: $20–$22/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>Escondido</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=6a259669-285f-42a0-9167-14bfb3da9b4f</apply_url>
+    <publish_date>2026-12-30</publish_date>
+    <salary_min>20</salary_min>
+    <salary_max>22</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
     <id>carejobs:fair-oaks-estates/residential-care-coordinator-rcc-at-privately-owned-assisted-living-community-in</id>
     <title>Residential Care Coordinator (RCC) at Privately Owned Assisted Living Community in Carmichael, CA</title>
     <employer>Fair Oaks Estates</employer>
@@ -156,24 +264,6 @@
     <location_type>Onsite</location_type>
     <category>Direct Services &amp; Support</category>
     <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-pm?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=8e788903-73ba-428d-845d-179ba9c0ceb3</apply_url>
-    <publish_date>2026-12-28</publish_date>
-    <salary_min>22</salary_min>
-    <salary_max>24</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:silverado/full-time-caregiver-am</id>
-    <title>Full Time Caregiver (AM)</title>
-    <employer>Silverado</employer>
-    <description>Silverado is advertising a Full Time Caregiver (AM) opening in Tustin, California. Employment type: Full-time. Employer-stated pay: $22–$24/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Tustin</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Full-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/silverado/full-time-caregiver-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed&amp;at=b82bde69-ab96-4f09-9007-4c06157b5872</apply_url>
     <publish_date>2026-12-28</publish_date>
     <salary_min>22</salary_min>
     <salary_max>24</salary_max>
@@ -555,6 +645,24 @@
     <publish_date>2026-12-15</publish_date>
     <salary_min>27</salary_min>
     <salary_max>30</salary_max>
+    <salary_currency>USD</salary_currency>
+    <salary_schedule>hourly</salary_schedule>
+  </job>
+  <job>
+    <id>carejobs:san-diego-youth-services/overnight-residential-counselor</id>
+    <title>Overnight Residential Counselor</title>
+    <employer>San Diego Youth Services</employer>
+    <description>San Diego Youth Services is advertising a Overnight Residential Counselor opening in San Diego, California. Employment type: Full-time. Employer-stated pay: $19–$21/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
+    <city>San Diego</city>
+    <state>California</state>
+    <country>United States</country>
+    <job_type>Full-time</job_type>
+    <location_type>Onsite</location_type>
+    <category>Direct Services &amp; Support</category>
+    <apply_url>https://carejobs.now/jobs/san-diego-youth-services/overnight-residential-counselor?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
+    <publish_date>2026-12-15</publish_date>
+    <salary_min>19</salary_min>
+    <salary_max>21</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
@@ -1279,24 +1387,6 @@
     <salary_schedule>hourly</salary_schedule>
   </job>
   <job>
-    <id>carejobs:oakmont-senior-living/medication-technician-part-time-am#5</id>
-    <title>Medication Technician - Part time- AM</title>
-    <employer>Oakmont Senior Living</employer>
-    <description>Oakmont Senior Living is advertising a Medication Technician - Part time- AM opening in Shingle Springs, California. Employment type: Part-time. Employer-stated pay: $18.00–$18.50/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Shingle Springs</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/oakmont-senior-living/medication-technician-part-time-am?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-20</publish_date>
-    <salary_min>18</salary_min>
-    <salary_max>18.5</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
     <id>carejobs:mbk-senior-living/memory-care-caregiver</id>
     <title>Memory Care Caregiver</title>
     <employer>MBK Senior Living</employer>
@@ -1401,24 +1491,6 @@
     <publish_date>2026-11-16</publish_date>
     <salary_min>25.24</salary_min>
     <salary_max>25.24</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <id>carejobs:mbk-senior-living/prn-medication-technician</id>
-    <title>PRN Medication Technician</title>
-    <employer>MBK Senior Living</employer>
-    <description>MBK Senior Living is advertising a PRN Medication Technician opening in Stockton: The Commons on Thornton, California. Employment type: Part-time. Employer-stated pay: $20.00–$22.00/hr. View the full employer listing, qualifications, and application instructions at the provided link. Source: CareJobs.Now.</description>
-    <city>Stockton: The Commons on Thornton</city>
-    <state>California</state>
-    <country>United States</country>
-    <job_type>Part-time</job_type>
-    <location_type>Onsite</location_type>
-    <category>Direct Services &amp; Support</category>
-    <apply_url>https://carejobs.now/jobs/mbk-senior-living/prn-medication-technician?utm_source=standard&amp;utm_medium=feed&amp;utm_campaign=standard-feed</apply_url>
-    <publish_date>2026-11-16</publish_date>
-    <salary_min>20</salary_min>
-    <salary_max>22</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
   </job>
